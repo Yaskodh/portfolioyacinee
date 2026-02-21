@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>SAÉ 1.01 | CAN NE555 & R-2R</title>
+</head>
+<body class="detail-page">
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="btn-back">← RETOUR</a>
+            <div class="logo">SAÉ 1.01</div>
+        </div>
+    </nav>
+
+    <main class="container detail-content">
+        
+        <header data-aos="fade-down">
+            <h1 class="glitch-fixed" data-text="CONVERTISSEUR ANALOGIQUE NUMÉRIQUE">CONVERTISSEUR ANALOGIQUE NUMÉRIQUE</h1>
+        </header>
+
+        <section class="glass-intro" data-aos="fade-up">
+            <p class="tagline">Utilisation de Protoboard & Conversion</p>
+            <p>Étude de la conception et du fonctionnement d'un circuit utilisant le circuit intégré NE555 en mode astable pour générer des signaux périodiques, couplé à une échelle de résistances R-2R pour la conversion numérique-analogique.</p>
+        </section>
+
+        <div class="tech-grid">
+            <div class="tech-box" data-aos="fade-right">
+                <h4>DÉVELOPPEMENT</h4>
+                <ul>
+                    <li><strong>Base de temps :</strong> Mise en œuvre d'un Timer NE555 astable avec calcul des résistances RA et RB pour le contrôle du clignotement d'une LED.</li>
+                    <li><strong>Conversion :</strong> Réalisation d'une échelle R-2R pour transformer des valeurs binaires en tensions analogiques proportionnelles.</li>
+                </ul>
+            </div>
+            <div class="tech-box" data-aos="fade-left">
+                <h4>CONCLUSION</h4>
+                <p>Maîtrise du prototypage sur platine d'essai et analyse de la précision des tensions de sortie en fonction de la base binaire ($2^n$).</p>
+            </div>
+        </div>
+
+        <section data-aos="fade-up" style="margin-top: 60px;">
+            <h4 style="color: var(--neon); font-family: 'Orbitron'; margin-bottom: 25px;">
+                | CONCEPTION SCHÉMATIQUE & CONVERSION
+            </h4>
+            <div class="project-gallery">
+                
+                <div class="img-container">
+                    <img src="images/image_889899.png" alt="Montage NE555 Astable" class="project-img">
+                    <span class="img-label">Base de temps : Timer NE555</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/image_88985e.png" alt="Réseau de résistances R-2R" class="project-img">
+                    <span class="img-label">Échelle de conversion R-2R</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/image_889839.png" alt="Schéma complet KiCad" class="project-img">
+                    <span class="img-label">Architecture globale du CAN</span>
+                </div>
+
+            </div>
+        </section>
+
+        <div style="margin-top:80px; text-align:center; padding-bottom: 50px;">
+            <a href="compte rendue BUT1.pdf" download class="btn-wave-action">📥 TÉLÉCHARGER LE RAPPORT NE555 (PDF)</a>
+        </div>
+
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>

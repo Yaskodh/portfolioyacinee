@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>SAÉ 5.01 | Système de suivi TurtleBot3</title>
+</head>
+<body class="detail-page">
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="btn-back">← RETOUR</a>
+            <div class="logo">SAÉ 5.01</div>
+        </div>
+    </nav>
+
+    <main class="container detail-content">
+        <header data-aos="fade-down">
+            <span class="id-tag">ROBOTIQUE & ÉLECTRONIQUE DE PUISSANCE</span>
+            <h1 class="glitch-fixed" data-text="SYSTÈME INFRAROUGE">SYSTÈME INFRAROUGE</h1>
+        </header>
+
+        <section class="glass-intro" data-aos="fade-up">
+            <p class="tagline">Analyse du Besoin & Localisation</p>
+            <p>Conception d'une balise émettrice et d'un système de réception embarqué permettant au robot TurtleBot3 de localiser et suivre une cible de manière autonome.</p>
+        </section>
+
+        <div class="tech-grid">
+            <div class="tech-box" data-aos="fade-right">
+                <h4>L'ÉMETTEUR (BALISE)</h4>
+                <ul>
+                    <li><strong>Signal :</strong> Génération d'un signal carré modulé à 10 kHz (T = 100 µs) avec des impulsions de 20 µs via un Timer NE555.</li>
+                    <li><strong>Puissance :</strong> Étage de commande utilisant un transistor PNP pour piloter la LED infrarouge et maximiser la portée de détection.</li>
+                </ul>
+            </div>
+            <div class="tech-box" data-aos="fade-left">
+                <h4>LE RÉCEPTEUR</h4>
+                <ul>
+                    <li><strong>TIA :</strong> Utilisation d'un amplificateur transimpédance (AOP LM741) pour convertir le courant photoélectrique du BP104 en tension exploitable.</li>
+                    <li><strong>Dimensionnement :</strong> Choix d'une résistance de rétroaction Rf = 100kΩ pour garantir une sensibilité élevée tout en préservant la bande passante nécessaire au signal.</li>
+                </ul>
+            </div>
+        </div>
+
+        <section data-aos="fade-up" style="margin-top: 60px;">
+            <h4 style="color: var(--neon); font-family: 'Orbitron'; margin-bottom: 25px;">
+                | ARCHITECTURE TECHNIQUE & ANALYSE DU SIGNAL
+            </h4>
+            <div class="project-gallery">
+                
+                <div class="img-container">
+                    <img src="images/sae501-schema.png" alt="Schéma complet" class="project-img">
+                    <span class="img-label">Circuit Émetteur / Récepteur</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/sae501-signal.png" alt="Chronogramme" class="project-img">
+                    <span class="img-label">Signal Modulé (10 kHz)</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/sae501-transistor.png" alt="Signal Transistor" class="project-img">
+                    <span class="img-label">États de la LED (PNP)</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/sae501-besoin.png" alt="Bête à cornes" class="project-img">
+                    <span class="img-label">Analyse du Besoin</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/sae501-pieuvre.png" alt="Diagramme Pieuvre" class="project-img">
+                    <span class="img-label">Analyse Fonctionnelle</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/sae501-ne555.png" alt="NE555" class="project-img">
+                    <span class="img-label">Composant d'Horloge</span>
+                </div>
+
+            </div>
+        </section>
+
+        <div style="margin-top:80px; text-align:center; padding-bottom: 50px;">
+            <a href="Rapport_SAE_Electronic 2 (1).pdf" download class="btn-wave-action">📥 TÉLÉCHARGER LE DOSSIER TECHNIQUE (PDF)</a>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>

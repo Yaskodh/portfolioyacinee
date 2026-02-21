@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>SAÉ 2.01 | Robotique Mobile</title>
+</head>
+<body class="detail-page">
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="btn-back">← RETOUR</a>
+            <div class="logo">SAÉ 2.01</div>
+        </div>
+    </nav>
+
+    <main class="container detail-content">
+        <header data-aos="fade-down">
+            <span class="id-tag">SYSTÈMES EMBARQUÉS & AUTOMATISME</span>
+            <h1 class="glitch-fixed" data-text="ROBOT AUTONOME">ROBOT AUTONOME</h1>
+        </header>
+
+        <section class="glass-intro" data-aos="fade-up">
+            <p class="tagline">Analyse du Besoin & Conception</p>
+            <p>Développement d'un système mobile capable de naviguer sans intervention humaine en détectant et contournant des obstacles physiques via une logique combinatoire.</p>
+        </section>
+
+        <div class="tech-grid">
+            <div class="tech-box" data-aos="fade-right">
+                <h4>DÉVELOPPEMENT TECHNIQUE</h4>
+                <ul>
+                    <li><strong>Capteurs :</strong> Utilisation de capteurs ultrasons HC-SR04 interfacés pour la détection de proximité en temps réel.</li>
+                    <li><strong>Motorisation :</strong> Pilotage de moteurs CC via un pont en H pour la gestion du sens de rotation et de la vitesse (PWM).</li>
+                    <li><strong>Algorithme :</strong> Implémentation d'un tableau de vérité traitant les entrées capteurs pour assurer la fluidité du mouvement.</li>
+                </ul>
+            </div>
+            <div class="tech-box" data-aos="fade-left">
+                <h4>COMPÉTENCES ACQUISES</h4>
+                <p>Maîtrise de la boucle de rétroaction et de l'intégration matériel/logiciel. Expertise en routage PCB (KiCad) et en interfaçage Arduino.</p>
+            </div>
+        </div>
+
+        <section data-aos="fade-up" style="margin-top: 60px;">
+            <h4 style="color: var(--neon); font-family: 'Orbitron'; margin-bottom: 25px;">
+                | ARCHITECTURE TECHNIQUE & RÉALISATION
+            </h4>
+            <div class="project-gallery">
+                
+                <div class="img-container">
+                    <img src="images/robot-reel.png" alt="Robot Physique" class="project-img">
+                    <span class="img-label">Prototype Final Assemblé</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/robot-pcb.png" alt="PCB" class="project-img">
+                    <span class="img-label">PCB Design (Y. Diallo)</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/robot-schema.png" alt="Schéma KiCad" class="project-img">
+                    <span class="img-label">Schéma Électronique</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/robot-cablage.png" alt="Arduino Câblage" class="project-img">
+                    <span class="img-label">Interfaçage Arduino Uno</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/robot-logique.png" alt="Tableau de vérité" class="project-img">
+                    <span class="img-label">Logique de Décision</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/robot-ultrasons.png" alt="Principe Ultrasons" class="project-img">
+                    <span class="img-label">Théorie de la Mesure</span>
+                </div>
+
+            </div>
+        </section>
+
+        <div style="margin-top:80px; text-align:center; padding-bottom: 50px;">
+            <a href="Rapport (2) (1) (1).pdf" download class="btn-wave-action">📥 TÉLÉCHARGER LE RAPPORT (PDF)</a>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>

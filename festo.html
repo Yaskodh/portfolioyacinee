@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Expertise Maintenance | Yacine Dehil</title>
+</head>
+<body class="detail-page">
+    <div class="cursor-dot"></div><div class="cursor-outline"></div>
+    
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="btn-back">← RETOUR</a>
+            <div class="logo">MAINTENANCE INDUSTRIELLE</div>
+        </div>
+    </nav>
+
+    <main class="container detail-content">
+        <header data-aos="fade-down">
+            <span class="id-tag">SYSTÈMES AUTOMATISÉS & GESTION</span>
+            <h1 class="glitch-fixed" data-text="STATION FESTO MPSD">STATION FESTO MPSD</h1>
+        </header>
+
+        <section class="glass-intro" data-aos="fade-up">
+            <p class="tagline">Audit technique et Optimisation de disponibilité</p>
+            <p>Analyse approfondie de la station de distribution FESTO. Ce projet articule la maîtrise technique des automates Siemens S7-1200 avec la gestion de maintenance assistée par ordinateur (GMAO) sous Excel/VBA.</p>
+        </section>
+
+        <div class="tech-box" style="margin-bottom: 40px;" data-aos="fade-right">
+            <h4 style="color: #00ff9d;">🛡️ MAINTENANCE PRÉVENTIVE : GESTION EXCEL</h4>
+            <ul>
+                <li><strong>Outil de GMAO :</strong> Développement d'un fichier Excel intelligent pour le suivi des équipements.</li>
+                <li><strong>Base de Données :</strong> Nomenclature complète (Tuyaux, Ventouses, Capteurs) avec gestion des stocks et coûts unitaires.</li>
+                <li><strong>Algorithme de Planning :</strong> Mises en forme conditionnelles pour alertes automatiques sur les dates d'intervention.</li>
+            </ul>
+        </div>
+
+        <div class="tech-box" style="margin-bottom: 40px;" data-aos="fade-left">
+            <h4 style="color: #ffb800;">🔧 MAINTENANCE CORRECTIVE : DIAGNOSTIC & AMDEC</h4>
+            <ul>
+                <li><strong>Analyse AMDEC :</strong> Calcul de criticité (Fréquence x Gravité x Détection) pour hiérarchiser les interventions.</li>
+                <li><strong>Arbre de Défaillance :</strong> Remontée des causes racines pour la panne "Pièce non aspirée" (Usure ventouse, vide).</li>
+                <li><strong>Indicateurs :</strong> Suivi des indicateurs de fiabilité (MTBF) et de maintenabilité (MTTR).</li>
+            </ul>
+        </div>
+
+        <div class="tech-box" style="margin-bottom: 40px;" data-aos="fade-right">
+            <h4 style="color: #ff00c1;">🚀 MAINTENANCE AMÉLIORATIVE : SUPERVISION VBA</h4>
+            <ul>
+                <li><strong>Développement VBA :</strong> Programmation de macros pour l'échange de données en temps réel via protocole FST4.</li>
+                <li><strong>IHM :</strong> Création de boutons ActiveX pour la mise à jour cyclique de l'état des stations.</li>
+                <li><strong>Automatisation :</strong> Procédures de test pour vérifier le remplissage des magasins à distance.</li>
+            </ul>
+        </div>
+
+        <section data-aos="fade-up">
+            <h4 style="color: var(--neon); font-family: 'Orbitron'; margin-bottom: 25px;">| DOCUMENTS TECHNIQUES & EXCEL</h4>
+            <div class="project-gallery">
+                <div class="img-container">
+                    <img src="images/festo-excel-planning.png" alt="Planning Excel" class="project-img">
+                    <span class="img-label">GMAO : Planning Préventif</span>
+                </div>
+                <div class="img-container">
+                    <img src="images/festo-vba-supervision.png" alt="Supervision VBA" class="project-img">
+                    <span class="img-label">IHM : Supervision VBA & MTBF</span>
+                </div>
+                <div class="img-container">
+                    <img src="images/festo-amdec.png" alt="Tableau AMDEC" class="project-img">
+                    <span class="img-label">Analyse du Système Réel</span>
+                </div>
+            </div>
+        </section>
+
+        <div style="margin-top:80px; text-align:center; padding-bottom: 50px;">
+            <a href="Station de distribution.pdf" download class="btn-wave-action">📥 TÉLÉCHARGER LE DOSSIER COMPLET (.PDF)</a>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>

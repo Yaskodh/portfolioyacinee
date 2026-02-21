@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>SAÉ 4.01 | IoT LoRaWAN</title>
+</head>
+<body class="detail-page">
+    <div class="cursor-dot"></div><div class="cursor-outline"></div>
+    
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="btn-back">← RETOUR</a>
+            <div class="monitoring-unit">
+                <div class="monit-text"><span class="spinner"></span> ANALYSE_SYSTEME_IOT</div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container detail-content">
+        <header data-aos="fade-down">
+            <span class="id-tag">TECHNOLOGIES & STANDARDS IOT</span>
+            <h1 class="glitch-fixed" data-text="RÉSEAU CAPTEUR LORAWAN">RÉSEAU CAPTEUR LORAWAN</h1>
+        </header>
+
+        <section class="glass-intro" data-aos="fade-up">
+            <p class="tagline">Problématique Professionnelle</p>
+            <p>Conception d'un objet connecté (Node) autonome pour mesurer et transmettre des données environnementales sur de longues distances via le protocole LoRaWAN, avec une optimisation énergétique stricte pour alimentation sur batterie.</p>
+        </section>
+
+        <div class="tech-grid">
+            <div class="tech-box" data-aos="fade-right">
+                <h4>1. ARCHITECTURE MATÉRIELLE</h4>
+                <ul>
+                    <li><strong>Microcontrôleur :</strong> STM32L432KC (Ultra-low-power) gérant le cycle de vie de l'objet et les modes de veille.</li>
+                    <li><strong>Capteur :</strong> SHT3x interfacé en I2C pour l'acquisition précise de la température et de l'humidité.</li>
+                    <li><strong>Communication :</strong> Module LoRa XM001 configuré en classe A pour une transmission longue portée et basse consommation.</li>
+                    <li><strong>Alimentation :</strong> Régulateur de tension 3.3V (ADP3338) et module BMS pour la gestion de la charge Li-ion.</li>
+                </ul>
+            </div>
+
+            <div class="tech-box" data-aos="fade-left">
+                <h4>2. DÉVELOPPEMENT & CLOUD</h4>
+                <ul>
+                    <li><strong>Embedded C :</strong> Programmation sous STM32CubeIDE avec utilisation des interruptions (IT) pour l'acquisition.</li>
+                    <li><strong>Payload Formatter :</strong> Création d'un décodeur JavaScript sur The Things Network (TTN) pour traiter les trames.</li>
+                    <li><strong>Supervision :</strong> Développement d'un dashboard sur TagoIO pour la visualisation en temps réel des données capteurs.</li>
+                </ul>
+            </div>
+        </div>
+
+        <section data-aos="fade-up" style="margin-top: 60px;">
+            <h4 style="color: var(--neon); font-family: 'Orbitron'; margin-bottom: 25px;">
+                | DÉVELOPPEMENT DU SYSTÈME IOT
+            </h4>
+            <div class="project-gallery">
+                
+                <div class="img-container">
+                    <img src="images/iot-dashboard.png" alt="Dashboard TagoIO" class="project-img">
+                    <span class="img-label">Supervision Cloud TagoIO</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/iot-pcb.png" alt="PCB IoT" class="project-img">
+                    <span class="img-label">Conception du Shield PCB</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/iot-schema.png" alt="Schéma complet" class="project-img">
+                    <span class="img-label">Schéma Électronique Global</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/iot-micro.png" alt="STM32 Pinout" class="project-img">
+                    <span class="img-label">Configuration STM32</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/iot-analyse.png" alt="Bête à cornes" class="project-img">
+                    <span class="img-label">Analyse du Besoin</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/iot-power.png" alt="Régulateur" class="project-img">
+                    <span class="img-label">Gestion de l'Énergie</span>
+                </div>
+
+            </div>
+        </section>
+
+        <div style="margin-top:80px; text-align:center; padding-bottom: 50px;" data-aos="zoom-in">
+            <a href="Rapport-SAE4.01_DEHIL_BONIN (1).pdf" download class="btn-wave-action">📥 TÉLÉCHARGER LE RAPPORT CAPTEUR IOT (PDF)</a>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>

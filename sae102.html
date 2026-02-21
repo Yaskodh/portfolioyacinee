@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>SAÉ 1.02 | Amplification & Écrêtage</title>
+</head>
+<body class="detail-page">
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="btn-back">← RETOUR</a>
+            <div class="logo">SAÉ 1.02</div>
+        </div>
+    </nav>
+
+    <main class="container detail-content">
+        <header data-aos="fade-down">
+            <span class="id-tag">ÉLECTRONIQUE ANALOGIQUE</span>
+            <h1 class="glitch-fixed" data-text="AMPLIFICATEUR & ÉCRÊTEUR">AMPLIFICATEUR & ÉCRÊTEUR</h1>
+        </header>
+
+        <section class="glass-intro" data-aos="fade-up">
+            <p class="tagline">Conception de Carte Électronique</p>
+            <p>Réalisation d'une chaîne de traitement de signal comprenant un étage amplificateur pour augmenter l'amplitude d'une sinusoïde d'entrée et un étage écrêteur pour limiter la tension de sortie.</p>
+        </section>
+
+        <div class="tech-grid">
+            <div class="tech-box" data-aos="fade-up">
+                <h4>DÉVELOPPEMENT TECHNIQUE</h4>
+                <ul>
+                    <li><strong>Étage Amplificateur :</strong> Étude comparative et utilisation d'amplificateurs opérationnels (type TL081) pour obtenir un gain en tension précis.</li>
+                    <li><strong>Simulation :</strong> Modélisation et validation du comportement dynamique du circuit sous LTSpice avant réalisation.</li>
+                    <li><strong>Protection :</strong> Conception d'un circuit écrêteur à diodes pour protéger les étages suivants de toute surtension.</li>
+                </ul>
+            </div>
+            <div class="tech-box" data-aos="fade-up" data-aos-delay="100">
+                <h4>RÉSULTATS & MAÎTRISE</h4>
+                <p>Mise en œuvre du flux de conception complet : calcul théorique des composants, saisie de schéma et routage de la carte PCB sous KiCad.</p>
+            </div>
+        </div>
+
+        <section data-aos="fade-up">
+            <h4 style="color: var(--neon); font-family: 'Orbitron'; margin: 40px 0 25px 0;">
+                | CONCEPTION, SIMULATION & RÉSULTATS RÉELS
+            </h4>
+            <div class="project-gallery">
+                
+                <div class="img-container">
+                    <img src="images/sae102-kicad.png" alt="Schéma KiCad" class="project-img">
+                    <span class="img-label">Saisie de Schéma (KiCad)</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/sae102-simulation.png" alt="Simulation LTSpice" class="project-img">
+                    <span class="img-label">Analyse Temporelle (LTSpice)</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/sae102-oscillo.png" alt="Signal Amplifié" class="project-img">
+                    <span class="img-label">Validation Oscilloscope</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/sae102-final.png" alt="Résultat Écrêtage" class="project-img">
+                    <span class="img-label">Signal de sortie Écrêté</span>
+                </div>
+
+                <div class="img-container">
+                    <img src="images/sae102-pcb.png" alt="Rendu PCB 3D" class="project-img">
+                    <span class="img-label">Routage du PCB Final</span>
+                </div>
+
+            </div>
+        </section>
+
+        <div style="margin-top:80px; text-align:center; padding-bottom: 50px;">
+            <a href="RapportSAe1.1 1.pdf" download class="btn-wave-action">📥 TÉLÉCHARGER LE RAPPORT COMPLET (PDF)</a>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>
